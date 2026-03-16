@@ -1,0 +1,44 @@
+[
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 0,
+    "type": "user",
+    "message": "what are you",
+    "timestamp": "2026-03-05T14:36:51.585Z"
+  },
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 1,
+    "type": "user",
+    "message": "\"问题\"",
+    "timestamp": "2026-03-05T14:42:17.185Z"
+  },
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 2,
+    "type": "user",
+    "message": "\"你可以输出中文吗\"",
+    "timestamp": "2026-03-05T14:42:33.512Z"
+  },
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 3,
+    "type": "user",
+    "message": "\"解释一下当前目录的结构\"",
+    "timestamp": "2026-03-05T14:42:59.131Z"
+  },
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 4,
+    "type": "user",
+    "message": "\"分析 src/main.py 的代码结构并给出优化建议\"",
+    "timestamp": "2026-03-05T14:44:56.592Z"
+  },
+  {
+    "sessionId": "855e255f-8f66-46a5-b691-2032b42f7ec8",
+    "messageId": 5,
+    "type": "user",
+    "message": "nano ~/.qwen/settings.json",
+    "timestamp": "2026-03-05T15:03:05.400Z"
+  }
+]

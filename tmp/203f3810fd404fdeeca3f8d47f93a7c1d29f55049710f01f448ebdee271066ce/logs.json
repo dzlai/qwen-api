@@ -1,0 +1,23 @@
+[
+  {
+    "sessionId": "b09a130d-bae8-4302-a213-a90a3821af67",
+    "messageId": 0,
+    "type": "user",
+    "message": "请帮我创建一个 Python Web 项目结构，包含：1. 主应用文件 app.py（使用 Flask）2. 配置文件 config.py3. 工具函数 utils.py 4. requirements.txt 5. README.md",
+    "timestamp": "2026-03-14T10:42:54.584Z"
+  },
+  {
+    "sessionId": "b09a130d-bae8-4302-a213-a90a3821af67",
+    "messageId": 1,
+    "type": "user",
+    "message": "请安装依赖并运行这个 Flask 应用",
+    "timestamp": "2026-03-14T10:44:16.292Z"
+  },
+  {
+    "sessionId": "b09a130d-bae8-4302-a213-a90a3821af67",
+    "messageId": 2,
+    "type": "user",
+    "message": "请给 app.py 添加一个 /api/health 健康检查接口",
+    "timestamp": "2026-03-14T10:45:53.232Z"
+  }
+]

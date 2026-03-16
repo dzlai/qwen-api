@@ -1,0 +1,24 @@
+{
+  "env": {
+    "BAILIAN_API_KEY": "sk-959ad26893c94a8e9a27cefd832c8ad6"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "qwen3.5-plus",
+        "name": "[Bailian] qwen3.5-plus",
+        "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "envKey": "BAILIAN_API_KEY"
+      }
+    ]
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "model": {
+    "name": "qwen3.5-plus"
+  },
+  "$version": 3
+}

@@ -1,0 +1,47 @@
+2026-03-14T10:42:21.577Z [INFO] Config initialization started
+2026-03-14T10:42:21.612Z [DEBUG] Extension manager initialized
+2026-03-14T10:42:21.612Z [INFO] [SKILL_MANAGER] Starting skill directory watchers...
+2026-03-14T10:42:21.646Z [DEBUG] [SKILL_MANAGER] Loading project level skills from: /home/ldec/my-project/.qwen/skills
+2026-03-14T10:42:21.646Z [DEBUG] [SKILL_MANAGER] Loading skills from directory: /home/ldec/my-project/.qwen/skills
+2026-03-14T10:42:21.646Z [INFO] [SKILL_MANAGER] Refreshing skills cache...
+2026-03-14T10:42:21.651Z [DEBUG] [SKILL_MANAGER] Cannot read skills directory /home/ldec/my-project/.qwen/skills: ENOENT: no such file or directory, scandir '/home/ldec/my-project/.qwen/skills'
+2026-03-14T10:42:21.651Z [DEBUG] [SKILL_MANAGER] Loaded 0 project level skills
+2026-03-14T10:42:21.651Z [DEBUG] [SKILL_MANAGER] Loaded 0 project level skills
+2026-03-14T10:42:21.651Z [DEBUG] [SKILL_MANAGER] Loading user level skills from: /home/ldec/.qwen/skills
+2026-03-14T10:42:21.651Z [DEBUG] [SKILL_MANAGER] Loading skills from directory: /home/ldec/.qwen/skills
+2026-03-14T10:42:21.654Z [DEBUG] [SKILL_MANAGER] Found 0 entries in /home/ldec/.qwen/skills
+2026-03-14T10:42:21.654Z [DEBUG] [SKILL_MANAGER] Loaded 0 user level skills
+2026-03-14T10:42:21.654Z [DEBUG] [SKILL_MANAGER] Loaded 0 extension-level skills from 0 extensions
+2026-03-14T10:42:21.654Z [DEBUG] [SKILL_MANAGER] Loaded 0 user level skills
+2026-03-14T10:42:21.654Z [DEBUG] [SKILL_MANAGER] Loaded 0 extension level skills
+2026-03-14T10:42:21.654Z [INFO] [SKILL_MANAGER] Skills cache refreshed: 0 total skills loaded
+2026-03-14T10:42:21.655Z [INFO] [SKILL_MANAGER] Skill directory watchers started
+2026-03-14T10:42:21.655Z [DEBUG] Skill manager initialized
+2026-03-14T10:42:21.656Z [DEBUG] [MEMORY_DISCOVERY] Loading server hierarchical memory for CWD: /home/ldec/my-project (importFormat: tree)
+2026-03-14T10:42:21.658Z [DEBUG] [MEMORY_DISCOVERY] Searching for QWEN.md starting from CWD: /home/ldec/my-project
+2026-03-14T10:42:21.675Z [DEBUG] [MEMORY_DISCOVERY] Determined project root: None
+2026-03-14T10:42:21.692Z [DEBUG] [MEMORY_DISCOVERY] Final ordered QWEN.md paths to read: ["/home/ldec/.qwen/output-language.md"]
+2026-03-14T10:42:21.705Z [DEBUG] [MEMORY_DISCOVERY] Successfully read and processed imports: /home/ldec/.qwen/output-language.md (Length: 812)
+2026-03-14T10:42:21.706Z [DEBUG] Hierarchical memory loaded
+2026-03-14T10:42:21.706Z [DEBUG] [SKILL_MANAGER] Listing skills
+2026-03-14T10:42:21.706Z [DEBUG] [SKILL_MANAGER] Using cached skills
+2026-03-14T10:42:21.706Z [DEBUG] [SKILL_MANAGER] Processing 0 project level skills
+2026-03-14T10:42:21.706Z [DEBUG] [SKILL_MANAGER] Processing 0 user level skills
+2026-03-14T10:42:21.706Z [DEBUG] [SKILL_MANAGER] Processing 0 extension level skills
+2026-03-14T10:42:21.706Z [INFO] [SKILL_MANAGER] Listed 0 unique skills
+2026-03-14T10:42:21.708Z [DEBUG] ToolRegistry created: ["task","skill","list_directory","read_file","grep_search","glob","edit","write_file","run_shell_command","save_memory","todo_write","exit_plan_mode","web_fetch"] (13 tools)
+2026-03-14T10:42:21.708Z [INFO] Tool registry initialized with 13 tools
+2026-03-14T10:42:21.709Z [INFO] Gemini client initialized
+2026-03-14T10:42:21.710Z [INFO] Config initialization completed
+2026-03-14T10:42:54.584Z [DEBUG] Received user query (118 chars)
+2026-03-14T10:43:30.116Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.132Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.164Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.186Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.191Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.195Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.203Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.199Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:43:30.207Z [DEBUG] [QWEN_LOGGER] QwenLogger: Flush already in progress, marking pending flush.
+2026-03-14T10:44:16.292Z [DEBUG] Received user query (19 chars)
+2026-03-14T10:45:53.232Z [DEBUG] Received user query (33 chars)

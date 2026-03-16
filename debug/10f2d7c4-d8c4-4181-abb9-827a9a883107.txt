@@ -1,0 +1,36 @@
+2026-03-05T15:17:20.164Z [INFO] Config initialization started
+2026-03-05T15:17:20.164Z [INFO] [SKILL_MANAGER] Starting skill directory watchers...
+2026-03-05T15:17:20.164Z [DEBUG] Extension manager initialized
+2026-03-05T15:17:20.165Z [INFO] [SKILL_MANAGER] Refreshing skills cache...
+2026-03-05T15:17:20.165Z [DEBUG] [SKILL_MANAGER] Loading project level skills from: /mnt/c/Windows/system32/.qwen/skills
+2026-03-05T15:17:20.165Z [DEBUG] [SKILL_MANAGER] Loading skills from directory: /mnt/c/Windows/system32/.qwen/skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Cannot read skills directory /mnt/c/Windows/system32/.qwen/skills: ENOENT: no such file or directory, scandir '/mnt/c/Windows/system32/.qwen/skills'
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loaded 0 project level skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loaded 0 project level skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loading user level skills from: /home/ldec/.qwen/skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loading skills from directory: /home/ldec/.qwen/skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Found 0 entries in /home/ldec/.qwen/skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loaded 0 user level skills
+2026-03-05T15:17:20.166Z [DEBUG] [SKILL_MANAGER] Loaded 0 user level skills
+2026-03-05T15:17:20.167Z [DEBUG] [SKILL_MANAGER] Loaded 0 extension-level skills from 0 extensions
+2026-03-05T15:17:20.167Z [DEBUG] [SKILL_MANAGER] Loaded 0 extension level skills
+2026-03-05T15:17:20.167Z [INFO] [SKILL_MANAGER] Skills cache refreshed: 0 total skills loaded
+2026-03-05T15:17:20.168Z [INFO] [SKILL_MANAGER] Skill directory watchers started
+2026-03-05T15:17:20.168Z [DEBUG] Skill manager initialized
+2026-03-05T15:17:20.168Z [DEBUG] [MEMORY_DISCOVERY] Loading server hierarchical memory for CWD: /mnt/c/Windows/system32 (importFormat: tree)
+2026-03-05T15:17:20.169Z [DEBUG] [MEMORY_DISCOVERY] Searching for QWEN.md starting from CWD: /mnt/c/Windows/system32
+2026-03-05T15:17:20.171Z [DEBUG] [MEMORY_DISCOVERY] Determined project root: None
+2026-03-05T15:17:20.172Z [DEBUG] [MEMORY_DISCOVERY] Final ordered QWEN.md paths to read: ["/home/ldec/.qwen/output-language.md"]
+2026-03-05T15:17:20.185Z [DEBUG] [MEMORY_DISCOVERY] Successfully read and processed imports: /home/ldec/.qwen/output-language.md (Length: 812)
+2026-03-05T15:17:20.185Z [DEBUG] Hierarchical memory loaded
+2026-03-05T15:17:20.186Z [DEBUG] [SKILL_MANAGER] Listing skills
+2026-03-05T15:17:20.186Z [DEBUG] [SKILL_MANAGER] Using cached skills
+2026-03-05T15:17:20.186Z [DEBUG] [SKILL_MANAGER] Processing 0 project level skills
+2026-03-05T15:17:20.186Z [DEBUG] [SKILL_MANAGER] Processing 0 user level skills
+2026-03-05T15:17:20.186Z [DEBUG] [SKILL_MANAGER] Processing 0 extension level skills
+2026-03-05T15:17:20.186Z [INFO] [SKILL_MANAGER] Listed 0 unique skills
+2026-03-05T15:17:20.187Z [DEBUG] ToolRegistry created: ["task","skill","list_directory","read_file","grep_search","glob","save_memory","todo_write","exit_plan_mode","web_fetch"] (10 tools)
+2026-03-05T15:17:20.187Z [INFO] Tool registry initialized with 10 tools
+2026-03-05T15:17:20.208Z [INFO] Gemini client initialized
+2026-03-05T15:17:20.208Z [INFO] Config initialization completed
+2026-03-05T15:17:20.247Z [DEBUG] [STARTUP] Session ID: 10f2d7c4-d8c4-4181-abb9-827a9a883107
